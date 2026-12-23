@@ -68,3 +68,9 @@ payment is verified (usually within the hour).
 - `agent-card.json` — A2A-style discovery card
 - `server.json` — MCP Registry metadata
 - `pyproject.toml` — package metadata for the MCP client
+
+## Glama listing
+
+[![ForgingStack Watchtower MCP server](https://glama.ai/mcp/servers/ForgingStack/forgingstack-watchtower/badges/score.svg)](https://glama.ai/mcp/servers/ForgingStack/forgingstack-watchtower)
+
+Browse the server's tools and quality score on Glama, and test it online using the [MCP Inspector](https://glama.ai/mcp/inspector).
